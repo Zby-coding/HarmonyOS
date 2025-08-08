@@ -1,0 +1,6 @@
+{
+  "layered-image": {
+    "foreground": "$media:ic_dy",
+    "background": "$media:ic_black"
+  }
+}

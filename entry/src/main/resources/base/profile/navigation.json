@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "son1",
+      "pageSourceFile": "src/main/ets/test/navigation/son.ets",
+      "buildFunction": "sonBuilder"
+    }
+  ]
+}
