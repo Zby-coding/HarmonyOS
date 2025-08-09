@@ -3,7 +3,7 @@ import { TaskItem } from '../pages/view/TaskItem.ets';
 
 @Entry
 @Component
-struct Pages02_TaskList {
+struct TaskList {
   @State message: string = 'Hello World';
   scroll: Scroller = new Scroller()
 

@@ -1,7 +1,7 @@
 {
   "src": [
-    "pages/Pages02_TaskList",
-    "pages/Page03_AddTask",
+    "pages/TaskList",
+    "pages/AddTask",
     "case/728/XCFHomePage_1",
     "case/728/XCFDetailPage",
     "pages/Index",
@@ -35,6 +35,9 @@
     "test/dialog/dialogIndex",
     "test/dialog/index",
     "test/dialog/TwoLevelPageSheet",
-    "Demo/UserRegisterPage"
+    "Demo/UserRegisterPage",
+    "test/http/AxiosTestPage",
+    "test/thread/TestPage",
+    "pages/viewModel/State"
   ]
 }
